@@ -1,0 +1,1 @@
+rootProject.name = "jmx-message-monitor-test"
